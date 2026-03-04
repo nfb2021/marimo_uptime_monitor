@@ -56,7 +56,7 @@ After installing, restart your terminal so that `uv` is on your `PATH`.
 1. **Clone the repository:**
 
    ```bash
-   git clone <repo-url>
+   git clone https://github.com/nfb2021/marimo_uptime_monitor.git
    cd marimo_uptime_monitor
    ```
 
