@@ -53,11 +53,10 @@ After installing, restart your terminal so that `uv` is on your `PATH`.
 
 ## Installation
 
-1. **Clone or copy** this folder to your machine.
-
-2. **Open a terminal** in the project directory:
+1. **Clone the repository:**
 
    ```bash
+   git clone <repo-url>
    cd marimo_uptime_monitor
    ```
 
@@ -154,12 +153,13 @@ options:
 
 ```
 marimo_uptime_monitor/
-├── monitor_sources.py     # Availability checker (CLI)
-├── source_dashboard.py    # Marimo live dashboard
-├── pyproject.toml         # Project metadata & dependencies
-├── uv.lock                # Locked dependency versions
+├── monitor_sources.py            # Availability checker (CLI)
+├── source_dashboard.py           # Marimo live dashboard
+├── climers-dashboard.service     # systemd user service for Linux deployment
+├── pyproject.toml                # Project metadata & dependencies
+├── uv.lock                       # Locked dependency versions
 └── data/
-    └── source_availability.duckdb   # Created on first run
+    └── source_availability.duckdb  # Created on first run (git-ignored)
 ```
 
 ## Database schema
