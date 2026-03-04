@@ -1,0 +1,15 @@
+[Unit]
+Description=CLIMERS Data Source Availability Dashboard
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/marimo_uptime_monitor
+ExecStart=%h/.local/bin/uv run marimo run source_dashboard.py --host 0.0.0.0 --port 2718 --headless
+Restart=on-failure
+RestartSec=10
+Environment=HOME=%h
+
+[Install]
+WantedBy=default.target
